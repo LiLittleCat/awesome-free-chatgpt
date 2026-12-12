@@ -4502,6 +4502,7 @@ gpt-4o-mini、gpt-4o、gpt-4o-all、gpt-4、gpt-4-all、o3-mini、claude、gemin
 
 ### 💻 开发者工具
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 - 👍 [Codeium · Free AI Code Completion & Chat](https://codeium.com/) - Codeium offers best in class AI code completion & search — all for free. It supports over 70+ languages and integrates with your favorite IDEs, with lightning fast speeds and state-of-the-art suggestion quality.
 - [Cursor | Build Fast](https://www.cursor.so/) - The AI-first code editor. Build software faster in an editor designed for pair-programming with AI
 - [Bito AI - Become a 10X Dev with Bito AI - Bito](https://bito.ai/)
