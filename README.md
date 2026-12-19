@@ -4507,6 +4507,10 @@ gpt-4o-mini、gpt-4o、gpt-4o-all、gpt-4、gpt-4-all、o3-mini、claude、gemin
 - [Bito AI - Become a 10X Dev with Bito AI - Bito](https://bito.ai/)
 - [Meaningful Code Tests for Busy Devs | CodiumAI](https://www.codium.ai/) - With CodiumAI, you get non-trivial tests suggested right inside your IDE, so you can code smart, create more value, and stay confident when you push.
 
+### 🧭 AI 工具导航
+
+- [AI Catly](https://aicatly.com) - 中英双语 AI 工具导航站，收录 5,193+ 工具并按 210 个任务场景组织，每个条目包含定价与优缺点对比，可按"要完成什么任务"快速选型。
+
 ---
 
 ### 🌟 Star History
