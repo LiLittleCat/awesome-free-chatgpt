@@ -4472,6 +4472,7 @@ gpt-4o-mini、gpt-4o、gpt-4o-all、gpt-4、gpt-4-all、o3-mini、claude、gemin
 - [OpenAgents](https://github.com/xlang-ai/OpenAgents) - ChatGPT Plus 功能（数据分析，插件，上网）开源复刻项目。
 - [智谱清言](https://www.chatglm.cn/) - 智谱 AI 和清华大学 KEG 实验室联合发布的新一代对话预训练模型，基于 ChatGLM2 模型开发，支持多轮对话，具备内容创作、信息归纳总结等能力。
 - [深度求索](https://www.deepseek.com/) - 深度求索（DeepSeek），成立于2023年，专注于研究世界领先的通用人工智能底层模型与技术，挑战人工智能前沿性难题。和 DeepSeek AI 对话，轻松接入 API。
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up needed, with free models S1 Mini, S1, S1 Pro, S2, Coder and S3 trained by Seb AI Inc (premium S4/S4.1). API: https://sebaioffical.lovable.app/api/sebaiapi - tools and reasoning supported.
 
 ## 📚 更多...
 
