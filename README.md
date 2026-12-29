@@ -4478,6 +4478,7 @@ gpt-4o-mini、gpt-4o、gpt-4o-all、gpt-4、gpt-4-all、o3-mini、claude、gemin
 ### 💿 构建你自己的 ChatGPT 镜像
 
 - https://lobechat.com/ - LobeChat：个人 LLM 效能工具，给自己一个更聪明的大脑
+- https://alook.ai/chatgpt-group-chat - Alook：开源（Apache-2.0）多人团队与社区 AI 协同聊天工作空间，支持将本地 Codex / ChatGPT、Claude Code、OpenCode 等 Agent 接入共享频道协作，零人头席位税（[GitHub](https://github.com/alookai/alook)）
 - https://github.com/Yidadaa/ChatGPT-Next-Web - One-Click to deploy well-designed ChatGPT web UI on Vercel. 一键拥有你自己的 ChatGPT 网页服务。
 - https://github.com/mckaywrigley/chatbot-ui - An open source ChatGPT UI.
 - https://github.com/Chanzhaoyu/chatgpt-web - 用 Express 和 Vue3 搭建的 ChatGPT 演示网页
