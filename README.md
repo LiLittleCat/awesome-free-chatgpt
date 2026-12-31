@@ -39,6 +39,7 @@
     * [🌟 Star History](#-star-history)
     * [💞 Contributors](#-contributors)
 <!-- TOC -->
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON locally.
 
 ## 💬 ChatGPT 镜像列表
 
