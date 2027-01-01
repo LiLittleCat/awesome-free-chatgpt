@@ -4506,6 +4506,7 @@ gpt-4o-mini、gpt-4o、gpt-4o-all、gpt-4、gpt-4-all、o3-mini、claude、gemin
 - [Cursor | Build Fast](https://www.cursor.so/) - The AI-first code editor. Build software faster in an editor designed for pair-programming with AI
 - [Bito AI - Become a 10X Dev with Bito AI - Bito](https://bito.ai/)
 - [Meaningful Code Tests for Busy Devs | CodiumAI](https://www.codium.ai/) - With CodiumAI, you get non-trivial tests suggested right inside your IDE, so you can code smart, create more value, and stay confident when you push.
+- [Veselo AI](https://veselo.ai/en/) - Unified OpenAI (`/v1`) & Anthropic (`/v1/messages`) API gateway (306+ live models), remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`), 83 free online developer/creator tools, and MIT SDKs (`KOLAYDER69/veselo-ai`).
 
 ---
 
